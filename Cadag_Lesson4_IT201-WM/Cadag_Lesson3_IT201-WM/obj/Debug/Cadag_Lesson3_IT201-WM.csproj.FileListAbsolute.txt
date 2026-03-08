@@ -1,0 +1,10 @@
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\bin\Debug\Cadag_Lesson3_IT201-WM.exe.config
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\bin\Debug\Cadag_Lesson3_IT201-WM.exe
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\bin\Debug\Cadag_Lesson3_IT201-WM.pdb
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\obj\Debug\Cadag_Lesson3_IT201-WM.csproj.AssemblyReference.cache
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\obj\Debug\Cadag_Lesson3_IT201_WM.Form1.resources
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\obj\Debug\Cadag_Lesson3_IT201_WM.Properties.Resources.resources
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\obj\Debug\Cadag_Lesson3_IT201-WM.csproj.GenerateResource.cache
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\obj\Debug\Cadag_Lesson3_IT201-WM.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\obj\Debug\Cadag_Lesson3_IT201-WM.exe
+C:\Users\pc\source\repos\Cadag_Lesson3_IT201-WM\Cadag_Lesson3_IT201-WM\obj\Debug\Cadag_Lesson3_IT201-WM.pdb
